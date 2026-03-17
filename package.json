@@ -9,7 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.99.2",
+    "axios": "^1.13.6",
     "next": "16.1.7",
+    "openai": "^6.31.0",
     "react": "19.2.3",
     "react-dom": "19.2.3"
   },
